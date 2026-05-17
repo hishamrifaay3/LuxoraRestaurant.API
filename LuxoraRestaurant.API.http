@@ -1,0 +1,6 @@
+@LuxoraRestaurant.API_HostAddress = http://localhost:5186
+
+GET {{LuxoraRestaurant.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
